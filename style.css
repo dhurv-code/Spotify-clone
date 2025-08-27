@@ -1,0 +1,92 @@
+body{
+    background-color: rgb(163, 139, 107);
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    height: 85px;
+    background-color: rgb(14, 17, 17);
+    color: bisque;
+
+}
+nav ul li{
+    padding: 0 13px;
+}
+.brand img{
+    height: 45px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight:bolder ;
+}
+.container{
+    min-height: 75vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    margin: 23px auto;
+    width: 35%;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url('music image.jpg');
+}
+.bottom{
+    position: sticky;
+    height: 100px;
+    background-color: black;
+    color: white ;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    
+
+}
+#myProgressBar{
+    width: 90vw;
+    cursor: pointer;
+    /* text-align: center; */
+
+}
+.icons{
+    margin-top: 30px;
+
+}
+.icons i{
+    cursor: pointer;
+}
+.bottom img{
+    height: 50px;
+}
+.songItem{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    padding: 20px;
+    display: flex;
+    text-align: left;
+    background-color: white;
+    width: 50%;
+    border-radius: 15px;
+    color:black
+     
+}
+.timestamp{
+    margin: 20px;
+    padding: 10px;
+}
+.timestamp i{
+    cursor: pointer;
+}
+.item{
+    padding: 30px;
+}
